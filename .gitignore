@@ -3,7 +3,6 @@ venv/
 .venv/
 
 # Editor Configurations
-.vscode/
 .idea/
 
 # Python
@@ -44,3 +43,5 @@ settings.json
 *.egg-info
 build
 LLM
+config.bat
+node_modules
