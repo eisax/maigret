@@ -19,6 +19,8 @@ import maigret.settings
 from maigret.sites import MaigretDatabase
 from maigret.report import generate_report_context
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 # Use environment variable for secret key, generate random one if not set
 app.secret_key = os.getenv('FLASK_SECRET_KEY', os.urandom(24).hex())
